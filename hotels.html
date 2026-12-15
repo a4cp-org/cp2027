@@ -9,10 +9,10 @@
 		CP 2027, CP-2027, cp2027, cp27, cp 27, cp 2027, Conference of Principle and Practice of Constraint Programming"/>
 		<link rel="stylesheet" href="assets/css/main.css" />
 <style>
-			.photo-grid { columns: 3 210px; column-gap: 12px; margin: 0.8em 0 1.8em 0; }
-			.photo-grid figure { break-inside: avoid; -webkit-column-break-inside: avoid; margin: 0 0 12px 0; }
+			.photo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap: 12px; margin: 0.8em 0 1.8em 0; }
+			.photo-grid figure { min-width: 0; margin: 0; }
 			.photo-grid a { display: block; border-bottom: none; }
-			.photo-grid img { width: 100%; height: auto; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,.15); display: block; transition: box-shadow .25s ease; }
+			.photo-grid img { width: 100%; aspect-ratio: 16 / 11; height: auto; object-fit: cover; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,.15); display: block; transition: box-shadow .25s ease; }
 			.photo-grid a:hover img { box-shadow: 0 6px 16px rgba(0,0,0,.28); }
 			.photo-grid figcaption { font-size: .78em; color: #8a8a8a; margin-top: 4px; }
 		</style>
@@ -66,236 +66,134 @@
                 }());
                 </script>
 
-                <h2><a href="https://www.ihg.com/intercontinental/hotels/gb/en/changchun/cgqtz/hoteldetail">InterContinental Changchun High Tech Zone</a> (5-star)<br>CNY 600 (approx. EUR 83) per night</h2>
+                <h2><a href="https://www.ihg.com/intercontinental/hotels/gb/en/changchun/cgqtz/hoteldetail">InterContinental Changchun High Tech Zone</a></h2>
 
-				<p>Special group rate for CP: <b>TBD</b></p>
+				<p>Hotel rating: 5-star<br>Special hotel rate for CP: <strong>CNY 650 (approx. EUR 91) per night</strong>, including breakfast</p>
 
 				<p>This is <a href="venue.html">the conference venue</a> hotel.</p>
 
 				<div class="photo-grid">
-					<figure>
+<figure>
 						<a href="images/accommodation/intercontinental/gaoxin-1.jpg" target="_blank">
 							<img src="images/accommodation/intercontinental/gaoxin-1.jpg" loading="lazy" alt="InterContinental Changchun High Tech Zone — Exterior & surroundings" />
 						</a>
 						<figcaption>Exterior & surroundings</figcaption>
 					</figure>
-
 <figure>
 						<a href="images/accommodation/intercontinental/gaoxin-3.jpg" target="_blank">
 							<img src="images/accommodation/intercontinental/gaoxin-3.jpg" loading="lazy" alt="InterContinental Changchun High Tech Zone — Guest rooms" />
 						</a>
 						<figcaption>Guest rooms</figcaption>
 					</figure>
-
-					<figure>
+<figure>
 						<a href="images/accommodation/intercontinental/ic-03.jpg" target="_blank">
 							<img src="images/accommodation/intercontinental/ic-03.jpg" loading="lazy" alt="InterContinental Changchun High Tech Zone — Guest rooms" />
 						</a>
 						<figcaption>Guest rooms</figcaption>
 					</figure>
-
-					<figure>
-						<a href="images/accommodation/intercontinental/ic-04.jpg" target="_blank">
-							<img src="images/accommodation/intercontinental/ic-04.jpg" loading="lazy" alt="InterContinental Changchun High Tech Zone — Guest rooms" />
-						</a>
-						<figcaption>Guest rooms</figcaption>
-					</figure>
-
-					<figure>
+<figure>
 						<a href="images/accommodation/intercontinental/ic-05.jpg" target="_blank">
 							<img src="images/accommodation/intercontinental/ic-05.jpg" loading="lazy" alt="InterContinental Changchun High Tech Zone — Guest rooms" />
 						</a>
 						<figcaption>Guest rooms</figcaption>
 					</figure>
-
 <figure>
-						<a href="images/accommodation/intercontinental/ic-09.jpg" target="_blank">
-							<img src="images/accommodation/intercontinental/ic-09.jpg" loading="lazy" alt="InterContinental Changchun High Tech Zone — Guest rooms" />
-						</a>
-						<figcaption>Guest rooms</figcaption>
-					</figure>
-
-					<figure>
 						<a href="images/accommodation/intercontinental/ic-10.jpg" target="_blank">
 							<img src="images/accommodation/intercontinental/ic-10.jpg" loading="lazy" alt="InterContinental Changchun High Tech Zone — Guest rooms" />
 						</a>
 						<figcaption>Guest rooms</figcaption>
 					</figure>
-
-					<figure>
-						<a href="images/accommodation/intercontinental/ic-11.jpg" target="_blank">
-							<img src="images/accommodation/intercontinental/ic-11.jpg" loading="lazy" alt="InterContinental Changchun High Tech Zone — Guest rooms" />
-						</a>
-						<figcaption>Guest rooms</figcaption>
-					</figure>
-
 <figure>
 						<a href="images/accommodation/intercontinental/ic-13.jpg" target="_blank">
 							<img src="images/accommodation/intercontinental/ic-13.jpg" loading="lazy" alt="InterContinental Changchun High Tech Zone — Restaurants & dining" />
 						</a>
 						<figcaption>Restaurants & dining</figcaption>
 					</figure>
-
-					<figure>
-						<a href="images/accommodation/intercontinental/ic-14.jpg" target="_blank">
-							<img src="images/accommodation/intercontinental/ic-14.jpg" loading="lazy" alt="InterContinental Changchun High Tech Zone — Leisure & recreation" />
-						</a>
-						<figcaption>Leisure & recreation</figcaption>
-					</figure>
-
-					<figure>
+<figure>
 						<a href="images/accommodation/intercontinental/ic-15.jpg" target="_blank">
-							<img src="images/accommodation/intercontinental/ic-15.jpg" loading="lazy" alt="InterContinental Changchun High Tech Zone — Facilities" />
+							<img src="images/accommodation/intercontinental/ic-15.jpg" loading="lazy" alt="InterContinental Changchun High Tech Zone — Lounge & refreshments" />
 						</a>
-						<figcaption>Facilities</figcaption>
+						<figcaption>Lounge & refreshments</figcaption>
 					</figure>
-
 <figure>
 						<a href="images/accommodation/intercontinental/ic-21.jpg" target="_blank">
 							<img src="images/accommodation/intercontinental/ic-21.jpg" loading="lazy" alt="InterContinental Changchun High Tech Zone — Pool & fitness" />
 						</a>
 						<figcaption>Pool & fitness</figcaption>
 					</figure>
-
 <figure>
 						<a href="images/accommodation/intercontinental/ic-23.jpg" target="_blank">
 							<img src="images/accommodation/intercontinental/ic-23.jpg" loading="lazy" alt="InterContinental Changchun High Tech Zone — Restaurants & dining" />
 						</a>
 						<figcaption>Restaurants & dining</figcaption>
 					</figure>
-
-<figure>
-						<a href="images/accommodation/intercontinental/ic-26.jpg" target="_blank">
-							<img src="images/accommodation/intercontinental/ic-26.jpg" loading="lazy" alt="InterContinental Changchun High Tech Zone — Guest rooms" />
-						</a>
-						<figcaption>Guest rooms</figcaption>
-					</figure>
-
-					<figure>
-						<a href="images/accommodation/intercontinental/ic-27.jpg" target="_blank">
-							<img src="images/accommodation/intercontinental/ic-27.jpg" loading="lazy" alt="InterContinental Changchun High Tech Zone — Guest rooms" />
-						</a>
-						<figcaption>Guest rooms</figcaption>
-					</figure>
-
 </div>
 
-				<h2><a href="https://www.ihg.com/holidayinn/hotels/us/en/changchun/cgqhz/hoteldetail">Holiday Inn Changchun High Tech Zone</a> (4-star)<br>CNY 400 (approx. EUR 55) per night</h2>
+				<h2><a href="https://www.ihg.com/holidayinn/hotels/us/en/changchun/cgqhz/hoteldetail">Holiday Inn Changchun High Tech Zone</a></h2>
 
-				<p>Special group rate for CP: <b>TBD</b></p>
+				<p>Hotel rating: 4-star<br>Special hotel rate for CP: <strong>CNY 400 (approx. EUR 56) per night</strong>, including breakfast</p>
 
 				<p>Located in the Changchun High-Tech Industrial Development Zone, at No. 633 Zhenyu Street.</p>
 
 				<div class="photo-grid">
-					<figure>
+<figure>
 						<a href="images/accommodation/holidayinn/hi-01.jpg" target="_blank">
 							<img src="images/accommodation/holidayinn/hi-01.jpg" loading="lazy" alt="Holiday Inn Changchun High Tech Zone — Exterior & surroundings" />
 						</a>
 						<figcaption>Exterior & surroundings</figcaption>
 					</figure>
-
-					<figure>
-						<a href="images/accommodation/holidayinn/hi-02.jpg" target="_blank">
-							<img src="images/accommodation/holidayinn/hi-02.jpg" loading="lazy" alt="Holiday Inn Changchun High Tech Zone — Exterior & surroundings" />
-						</a>
-						<figcaption>Exterior & surroundings</figcaption>
-					</figure>
-
-					<figure>
-						<a href="images/accommodation/holidayinn/hi-03.jpg" target="_blank">
-							<img src="images/accommodation/holidayinn/hi-03.jpg" loading="lazy" alt="Holiday Inn Changchun High Tech Zone — Exterior & surroundings" />
-						</a>
-						<figcaption>Exterior & surroundings</figcaption>
-					</figure>
-
 <figure>
-						<a href="images/accommodation/holidayinn/hi-05.jpg" target="_blank">
-							<img src="images/accommodation/holidayinn/hi-05.jpg" loading="lazy" alt="Holiday Inn Changchun High Tech Zone — Exterior & surroundings" />
+						<a href="images/accommodation/holidayinn/hi-14.jpg" target="_blank">
+							<img src="images/accommodation/holidayinn/hi-14.jpg" loading="lazy" alt="Holiday Inn Changchun High Tech Zone — Guest rooms" />
 						</a>
-						<figcaption>Exterior & surroundings</figcaption>
+						<figcaption>Guest rooms</figcaption>
 					</figure>
-
 <figure>
 						<a href="images/accommodation/holidayinn/hi-07.jpg" target="_blank">
 							<img src="images/accommodation/holidayinn/hi-07.jpg" loading="lazy" alt="Holiday Inn Changchun High Tech Zone — Lobby & public areas" />
 						</a>
 						<figcaption>Lobby & public areas</figcaption>
 					</figure>
-
-					<figure>
+<figure>
 						<a href="images/accommodation/holidayinn/hi-08.jpg" target="_blank">
 							<img src="images/accommodation/holidayinn/hi-08.jpg" loading="lazy" alt="Holiday Inn Changchun High Tech Zone — Lobby & public areas" />
 						</a>
 						<figcaption>Lobby & public areas</figcaption>
 					</figure>
-
 <figure>
 						<a href="images/accommodation/holidayinn/hi-12.jpg" target="_blank">
 							<img src="images/accommodation/holidayinn/hi-12.jpg" loading="lazy" alt="Holiday Inn Changchun High Tech Zone — Guest rooms" />
 						</a>
 						<figcaption>Guest rooms</figcaption>
 					</figure>
-
-					<figure>
+<figure>
 						<a href="images/accommodation/holidayinn/hi-13.jpg" target="_blank">
 							<img src="images/accommodation/holidayinn/hi-13.jpg" loading="lazy" alt="Holiday Inn Changchun High Tech Zone — Guest rooms" />
 						</a>
 						<figcaption>Guest rooms</figcaption>
 					</figure>
-
-					<figure>
-						<a href="images/accommodation/holidayinn/hi-14.jpg" target="_blank">
-							<img src="images/accommodation/holidayinn/hi-14.jpg" loading="lazy" alt="Holiday Inn Changchun High Tech Zone — Guest rooms" />
-						</a>
-						<figcaption>Guest rooms</figcaption>
-					</figure>
-
-					<figure>
+<figure>
 						<a href="images/accommodation/holidayinn/hi-15.jpg" target="_blank">
 							<img src="images/accommodation/holidayinn/hi-15.jpg" loading="lazy" alt="Holiday Inn Changchun High Tech Zone — Guest rooms" />
 						</a>
 						<figcaption>Guest rooms</figcaption>
 					</figure>
-
-<figure>
-						<a href="images/accommodation/holidayinn/hi-17.jpg" target="_blank">
-							<img src="images/accommodation/holidayinn/hi-17.jpg" loading="lazy" alt="Holiday Inn Changchun High Tech Zone — Restaurants & dining" />
-						</a>
-						<figcaption>Restaurants & dining</figcaption>
-					</figure>
-
-					<figure>
-						<a href="images/accommodation/holidayinn/hi-18.jpg" target="_blank">
-							<img src="images/accommodation/holidayinn/hi-18.jpg" loading="lazy" alt="Holiday Inn Changchun High Tech Zone — Restaurants & dining" />
-						</a>
-						<figcaption>Restaurants & dining</figcaption>
-					</figure>
-
 <figure>
 						<a href="images/accommodation/holidayinn/hi-21.jpg" target="_blank">
 							<img src="images/accommodation/holidayinn/hi-21.jpg" loading="lazy" alt="Holiday Inn Changchun High Tech Zone — Lobby & public areas" />
 						</a>
 						<figcaption>Lobby & public areas</figcaption>
 					</figure>
-
-					<figure>
-						<a href="images/accommodation/holidayinn/hi-22.jpg" target="_blank">
-							<img src="images/accommodation/holidayinn/hi-22.jpg" loading="lazy" alt="Holiday Inn Changchun High Tech Zone — Restaurants & dining" />
-						</a>
-						<figcaption>Restaurants & dining</figcaption>
-					</figure>
-
-					<figure>
+<figure>
 						<a href="images/accommodation/holidayinn/hi-23.jpg" target="_blank">
 							<img src="images/accommodation/holidayinn/hi-23.jpg" loading="lazy" alt="Holiday Inn Changchun High Tech Zone — Restaurants & dining" />
 						</a>
 						<figcaption>Restaurants & dining</figcaption>
 					</figure>
-
 </div>
 
-<h2><a href="https://www.trip.com/hotels/changchun-hotel-detail-127700956/orange-hotel/">Orange Hotel (Changchun Jilin University South Campus Qianjin Street)</a> (3-star)<br>CNY 350 (approx. EUR 48) per night</h2>
-                <p>Special group rate for CP: <b>TBD</b></p>
+<h2><a href="https://www.trip.com/hotels/changchun-hotel-detail-127700956/orange-hotel/">Orange Hotel (Changchun Jilin University South Campus Qianjin Street)</a></h2>
+                <p>Hotel rating: 4-star<br>Special hotel rate for CP: <strong>CNY 280–450 (approx. EUR 39–63) per night</strong>, including breakfast</p>
                 <p>Located approximately 80 metres east of the intersection of Qianjin Street and Xinghuo Road, Changchun. The hotel is near Jilin University's South Campus.</p>
                 
                 <div class="photo-grid">
@@ -378,71 +276,27 @@
 			</nav>
 
 			<section>
-				<header class="major"><h3>Important Dates</h3></header>
-				<header><h4>Regular submissions</h4></header>
-            	<table style="font-size: .95em">
-	    		<col width="60%"><col width="40%">
-			<tr>
-				<th>Abstract Submission</th>
-				<td>TBD</td>
-			</tr>
-			
-			<tr>
-				<th>Full Paper Submission</th>
-				<td>TBD</td>
-			</tr>
-
-			<tr>
-				<th>Author Response Start</th>
-				<td>TBD</td>
-			</tr>
-
-			<tr>
-				<th>Author Response Due</th>
-				<td>TBD</td>
-			</tr>
-
-			</table>
-
-			<header><h4>SAT Fast-Track submissions</h4></header>
-			<table style="font-size: .95em">
-			<col width="60%"><col width="40%">
-			<tr>
-				<th>Abstract Submission</th>
-				<td>TBD</td>
-			</tr>
-
-			<tr>
-				<th>Full Paper Submission</th>
-				<td>TBD</td>
-			</tr>
-
-			<tr>
-				<th>Author Response Start</th>
-				<td>TBD</td>
-			</tr>
-
-			<tr>
-				<th>Author Response Due</th>
-				<td>TBD</td>
-			</tr>
-			</table>
-
-			<header><h4>Common dates</h4></header>
-			<table style="font-size: .95em">
-			<col width="60%"><col width="40%">
-                <tr>
-                    <th>Final Notification</th>
-                    <td>TBD</td>
-                </tr>
-
-                <tr>
-                    <th>Camera Ready</th>
-                    <td>TBD</td>
-                </tr>
-                </table>
-    		      <p style="font-size: .85em"> Dates are intended as <a href="https://www.timeanddate.com/time/zones/aoe">anywhere on Earth</a> (AoE). </p>                    
-			</section>
+<header class="major"><h3>Important Dates</h3></header>
+<header><h4>Regular submissions</h4></header>
+<table style="font-size: .95em"><col width="60%"><col width="40%">
+<tr><th>Submission site opening</th><td>February 1</td></tr>
+<tr><th>Abstract registration</th><td>March 17</td></tr>
+<tr><th>Paper submission</th><td>March 20</td></tr>
+<tr><th>Author rebuttal</th><td>April 27–30</td></tr>
+<tr><th>Final notification</th><td>May 10</td></tr>
+<tr><th>Camera Ready</th><td>May 17</td></tr>
+<tr><th>Main Conference</th><td>August 17–20</td></tr>
+</table>
+<header><h4>Workshops</h4></header>
+<table style="font-size: .95em"><col width="60%"><col width="40%"><tr><th>Dates</th><td>August 16</td></tr></table>
+<header><h4>Doctoral Program</h4></header>
+<table style="font-size: .95em"><col width="60%"><col width="40%">
+<tr><th>Abstract Deadline</th><td>TBD</td></tr>
+<tr><th>Submission Deadline</th><td>TBD</td></tr>
+<tr><th>Notification</th><td>TBD</td></tr>
+</table>
+<p style="font-size: .85em">Dates are intended as 11pm Anywhere on Earth (AoE, UTC-12).</p>
+</section>
 
 			<section>
 				<a class="twitter-timeline" data-width="400" data-height="800" data-dnt="true" data-theme="light" 
