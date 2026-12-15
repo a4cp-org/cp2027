@@ -9,12 +9,14 @@
 		CP 2027, CP-2027, cp2027, cp27, cp 27, cp 2027, Conference of Principle and Practice of Constraint Programming"/>
 		<link rel="stylesheet" href="assets/css/main.css" />
 <style>
-			.photo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap: 12px; margin: 0.8em 0 1.8em 0; }
+			.photo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0.8em 0 1.8em 0; }
 			.photo-grid figure { min-width: 0; margin: 0; }
 			.photo-grid a { display: block; border-bottom: none; }
 			.photo-grid img { width: 100%; aspect-ratio: 16 / 11; height: auto; object-fit: cover; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,.15); display: block; transition: box-shadow .25s ease; }
 			.photo-grid a:hover img { box-shadow: 0 6px 16px rgba(0,0,0,.28); }
 			.photo-grid figcaption { font-size: .78em; color: #8a8a8a; margin-top: 4px; }
+		@media (max-width: 736px) { .photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+            @media (max-width: 420px) { .photo-grid { grid-template-columns: 1fr; } }
 		</style>
 
 	</head>
@@ -42,7 +44,7 @@
 				<h2>Hotels and Jilin University</h2>
                 <p>Explore the locations of the conference venue, nearby hotels, and Jilin University Qianwei South Campus. Select a marker for details.</p>
                 <div id="accommodation-map" style="height: 430px; width: 100%; border-radius: 8px; margin-bottom: 1em;" role="region" aria-label="Map of hotels and Jilin University Qianwei South Campus"></div>
-                <p>Map locations are approximate. Campus buildings and entrances are spread across a large area; check your destination and route before travelling. <a href="https://www.openstreetmap.org/#map=15/43.8195/125.2790" target="_blank" rel="noopener">Open the area in OpenStreetMap</a>.</p>
+                <p>Map locations and straight-line distances are approximate; walking routes may be longer. Campus buildings and entrances are spread across a large area; check your destination and route before travelling. <a href="https://www.openstreetmap.org/#map=15/43.8195/125.2790" target="_blank" rel="noopener">Open the area in OpenStreetMap</a>.</p>
                 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
                 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
                 <script>
@@ -133,7 +135,7 @@
 
 				<p>Hotel rating: 4-star<br>Special hotel rate for CP: <strong>CNY 400 (approx. EUR 56) per night</strong>, including breakfast</p>
 
-				<p>Located in the Changchun High-Tech Industrial Development Zone, at No. 633 Zhenyu Street.</p>
+				<p>Located in the Changchun High-Tech Industrial Development Zone, at No. 633 Zhenyu Street. Approximately 80 metres from the conference venue in a straight line.</p>
 
 				<div class="photo-grid">
 <figure>
@@ -194,7 +196,7 @@
 
 <h2><a href="https://www.trip.com/hotels/changchun-hotel-detail-127700956/orange-hotel/">Orange Hotel (Changchun Jilin University South Campus Qianjin Street)</a></h2>
                 <p>Hotel rating: 4-star<br>Special hotel rate for CP: <strong>CNY 280–450 (approx. EUR 39–63) per night</strong>, including breakfast</p>
-                <p>Located approximately 80 metres east of the intersection of Qianjin Street and Xinghuo Road, Changchun. The hotel is near Jilin University's South Campus.</p>
+                <p>Located approximately 80 metres east of the intersection of Qianjin Street and Xinghuo Road, Changchun. The hotel is near Jilin University's South Campus and approximately 210 metres from the conference venue in a straight line.</p>
                 
                 <div class="photo-grid">
 <figure><a href="images/accommodation/orange/01.jpg" target="_blank"><img src="images/accommodation/orange/01.jpg" loading="lazy" alt="Orange Hotel — Exterior &amp; surroundings" /></a><figcaption>Exterior &amp; surroundings</figcaption></figure>
