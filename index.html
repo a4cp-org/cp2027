@@ -29,14 +29,24 @@
 				<div class="content">
 					<header>
  						<h2>The 33rd International Conference on Principles and Practice of Constraint Programming</h2>
-						<p>August 16 - 20, 2027, Changchun, China (physical meeting)
+						<p>August 16 - 20, 2027, Changchun, China (physical meeting)</p>
 					</header>
 
-					<span class="center">
-						<img class="center" src="images/cp2027-logo.svg" alt="" width="175"/>				
-					</span>
-					<br>
-					<br>
+					<div class="logo-story">
+                        <img src="images/cp2027-logo.svg" alt="CP 2027 logo featuring a stylised red-crowned crane" width="175" />
+                        <div class="logo-story-text">
+                            <span class="logo-story-kicker">THE STORY BEHIND THE LOGO</span>
+                            <h3>A symbol of Jilin</h3>
+                            <p>The red-crowned crane is a distinctive symbol of Jilin's natural landscapes. Its graceful silhouette and the logo's green-blue palette bring a sense of place to CP 2027 in Changchun.</p>
+                        </div>
+                    </div>
+                    <style>
+                    .logo-story{display:flex;align-items:center;gap:2.25em;max-width:740px;margin:2em auto 3em;padding:1.4em 2em;background:#f1f7f4;border-left:4px solid #438477;border-radius:6px}
+                    .logo-story img{display:block;width:175px;max-width:32%;height:auto;flex:0 0 auto}
+                    .logo-story-text{min-width:0}.logo-story-kicker{display:block;color:#61867a;font-size:.7em;font-weight:700;letter-spacing:.14em;margin-bottom:.65em}
+                    .logo-story h3{color:#184b55;margin:0 0 .55em}.logo-story p{margin:0;line-height:1.7}
+                    @media(max-width:600px){.logo-story{flex-direction:column;text-align:center;gap:1em;padding:1.5em}.logo-story img{max-width:175px;width:55%}}
+                    </style>
 
 
 					<!-- <p>
@@ -69,32 +79,41 @@
 				the <a href="https://www.a4cp.org/">Association for Constraint Programming</a>.
 
 
-				<p>The CP 2027 program will include presentations of high quality scientific papers on 
-				constraints technology, featuring multiple thematic tracks. It will be located in the beautiful Changchun, China.
-				Apart from the Technical Program consisting of the Main track and four tracks (Applications, Machine Learning, Operations Research and Trustworthy Decision-Making), there will be invited talks, tutorials and workshops.
+				<p>The CP 2027 program will feature scientific papers in two tracks: <strong>Technical</strong> and <strong>Application</strong>. The conference will also include invited talks, tutorials and workshops in Changchun, China. See the <a href="cfp.html">Call for Papers</a> for details on the tracks and primary keywords.</p>
 				</div>
 
 
-				<div class="campus-collage" aria-label="Views of Jilin University">
-  <img class="campus-main" src="images/home/campus-1.jpg" alt="Jilin University campus and university stone" />
-  <img class="campus-wide" src="images/gaoxin/2.png" alt="InterContinental Changchun High Tech Zone exterior" />
-  <img class="campus-top" src="images/gaoxin/3.png" alt="Interior of InterContinental Changchun High Tech Zone" />
-  <img class="campus-lake" src="images/home/campus-4.png" alt="Aerial view of a campus lake in autumn" />
-  <img class="campus-building" src="images/home/campus-5.png" alt="University building under a clear sky" />
-  <img class="campus-evening" src="images/home/campus-6.png" alt="Campus building at dusk" />
+                <div class="home-highlights" aria-label="Discover CP 2027 and Changchun">
+  <figure>
+    <img src="images/home/campus-1.jpg" alt="Jilin University campus" />
+    <figcaption><strong>Jilin University</strong><span>Our host university</span></figcaption>
+  </figure>
+  <figure>
+    <img src="images/gaoxin/2.png" alt="InterContinental Changchun High Tech Zone hotel exterior" />
+    <figcaption><strong>Conference Venue</strong><span>InterContinental Changchun High Tech Zone</span></figcaption>
+  </figure>
+  <figure>
+    <img src="images/home/jingyuetan.jpg" alt="Jingyuetan Scenic Area in Changchun" />
+    <figcaption><strong>Discover Changchun</strong><span>Jingyuetan Scenic Area</span><small>Photo: <a href="https://commons.wikimedia.org/wiki/File:%E5%87%80%E6%9C%88%E6%BD%AD_jing_yue_tan_-_panoramio.jpg">wanghongliu</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>; cropped for display.</small></figcaption>
+  </figure>
 </div>
 <style>
-.campus-collage{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:repeat(3,1fr);gap:6px;aspect-ratio:2.05;margin:1.5em 0 2em;overflow:hidden}
-.campus-collage img{display:block;width:100%;height:100%;min-height:0;object-fit:cover}
-.campus-main{grid-column:1;grid-row:1 / 4}.campus-wide{grid-column:2;grid-row:1 / 3}.campus-top{grid-column:3;grid-row:1}.campus-lake{grid-column:3;grid-row:2}.campus-building{grid-column:2;grid-row:3}.campus-evening{grid-column:3;grid-row:3}
-@media(max-width:736px){.campus-collage{grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,120px);aspect-ratio:auto;gap:4px}.campus-main{grid-column:1;grid-row:1 / 3}.campus-wide{grid-column:2;grid-row:1}.campus-top{grid-column:2;grid-row:2}.campus-lake{grid-column:1;grid-row:3}.campus-building{grid-column:2;grid-row:3}.campus-evening{display:none!important}}
+.home-highlights{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.15em;margin:1.5em 0 2em}
+.home-highlights figure{margin:0;min-width:0}
+.home-highlights img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.home-highlights figcaption{padding:.7em .1em 0;line-height:1.45}
+.home-highlights figcaption strong,.home-highlights figcaption span,.home-highlights figcaption small{display:block}
+.home-highlights figcaption strong{color:#3d4449;font-size:1.12em}
+.home-highlights figcaption span{margin-top:.15em}
+.home-highlights figcaption small{margin-top:.45em;font-size:.72em;line-height:1.4}
+@media(max-width:736px){.home-highlights{grid-template-columns:1fr;gap:1.5em}.home-highlights img{aspect-ratio:16/9}}
 </style>
 
 				<div id="Updates"><h2>Updates</h2><p>TBD</p></div>
 
 
 
-				<div id="Sponsors"><h2>Sponsors</h2><p><a href="https://www.jlu.edu.cn/" target="_blank" rel="noopener noreferrer" aria-label="Jilin University official website"><img src="images/sponsors/jilin-university.png" alt="Jilin University emblem" style="display:block;width:150px;max-width:100%;height:auto;"></a></p><h3>Platinum sponsors</h3><p>TBD</p><h3>Gold sponsors</h3><p>TBD</p><h3>Other sponsors</h3><p>TBD</p></div>
+				<div id="Sponsors"><h2>Sponsors</h2><p><a href="https://www.jlu.edu.cn/" target="_blank" rel="noopener noreferrer" aria-label="Jilin University official website"><img src="images/sponsors/jilin-university.png" alt="Jilin University emblem" style="display:block;width:150px;max-width:100%;height:auto;"></a></p></div>
 				</div>
 
 			</section>
@@ -150,13 +169,7 @@
 					</ul>
 				</li>
 				<li><a href="coc.html">Code of conduct</a></li>
-				<li>
-					<span class="opener">SPONSOR INFORMATION</span>
-					<ul>
-						<li><a href="sponsors.html">This year's sponsors</a></li>
-						<li><a href="sponsorship.html">Sponsorship for Constraint Programming (CP) 2027</a></li>
-					</ul>
-				</li>
+				
 				<li><a href="pictures.html">Pictures</a></li>
 				</ul>
 			</nav>
